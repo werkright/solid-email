@@ -1,0 +1,41 @@
+{
+  "name": "@werkright/solid-email",
+  "version": "0.1.0",
+  "description": "React Email's components for Solid 2, styled with Tailwind v4 classes that render inlines",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.tsx",
+      "solid": "./src/index.tsx",
+      "default": "./src/index.tsx"
+    },
+    "./render": {
+      "types": "./src/render.tsx",
+      "default": "./src/render.tsx"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@solidjs/web": "^2.0.0",
+    "css-tree": "^3.0.0",
+    "solid-js": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "css-tree": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@solidjs/web": "^2",
+    "@types/css-tree": "^3.2.0",
+    "css-tree": "^3.2.1",
+    "solid-js": "^2",
+    "typescript": "^7"
+  }
+}
