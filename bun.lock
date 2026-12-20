@@ -4,9 +4,11 @@
   "workspaces": {
     "": {
       "name": "@werkright/solid-email",
+      "dependencies": {
+        "@types/css-tree": "^3.2.0",
+      },
       "devDependencies": {
         "@solidjs/web": "^2",
-        "@types/css-tree": "^3.2.0",
         "css-tree": "^3.2.1",
         "solid-js": "^2",
         "typescript": "^7",

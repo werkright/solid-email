@@ -1,6 +1,6 @@
 {
   "name": "@werkright/solid-email",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "React Email's components for Solid 2, styled with Tailwind v4 classes that render inlines",
   "license": "MIT",
   "type": "module",
@@ -33,9 +33,11 @@
   },
   "devDependencies": {
     "@solidjs/web": "^2",
-    "@types/css-tree": "^3.2.0",
     "css-tree": "^3.2.1",
     "solid-js": "^2",
     "typescript": "^7"
+  },
+  "dependencies": {
+    "@types/css-tree": "^3.2.0"
   }
 }
