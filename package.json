@@ -3,6 +3,11 @@
   "version": "0.1.1",
   "description": "React Email's components for Solid 2, styled with Tailwind v4 classes that render inlines",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/werkright/solid-email.git"
+  },
+  "homepage": "https://github.com/werkright/solid-email#readme",
   "type": "module",
   "exports": {
     ".": {
